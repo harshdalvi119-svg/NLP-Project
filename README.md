@@ -5,7 +5,7 @@
 This project focuses on **Emotion Detection from Text** using Natural Language Processing (NLP) techniques and Machine Learning models.
 The system analyzes text input and predicts the underlying emotion such as happiness, sadness, anger, etc.
 
----
+--
 
 ## 🚀 Features
 
